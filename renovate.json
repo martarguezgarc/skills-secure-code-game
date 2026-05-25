@@ -1,5 +1,5 @@
 {
-  "extends": ["config:base"],
+  "extends": ["config:recommended"],
   "enabledManagers": ["github-actions"],
   "automerge": false
 }
